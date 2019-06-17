@@ -3,3 +3,6 @@ Read_Binary_New is the lead function for the Read_Binary step. The user calls Re
 **Required User Inputs:**
   * **infilename**: The full directory listing of the unprocessed input data file. 
        (Example:_'/kingair_data/snowie17/2DP/20170304/20170304.2d'_)
+  * **outfilename**: The full directory listing of the desired output file. The user also can just set this to '1' if the 
+       desired output file is simply the input file with 'DIMG.' before the file name.
+       (Example:_'/home/kshaffe5/files/DIMG.20170304.2DP'_)

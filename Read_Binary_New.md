@@ -2,4 +2,4 @@ Read_Binary_New is the lead function for the Read_Binary step. The user calls Re
 
 **Required User Inputs:**
   * _infilename_: The full directory listing of the unprocessed data file. 
-                  (Example: '/kingair_data/snowie17/2DP/20170304/20170304.2d')
+             (Example: '/kingair_data/snowie17/2DP/20170304/20170304.2d')

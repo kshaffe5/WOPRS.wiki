@@ -8,5 +8,4 @@ Read_Binary_New is the lead function for the Read_Binary step. The user calls Re
        (Example: _'/home/kshaffe5/files/DIMG.20170304.2DP'_)
        **or**
        (Example: _'1'_) 
-       Using the infilename example, choosing '1' as the outfilename is equivalent to setting the outfilename as:
-       _'/kingair_data/snowie17/2DP/20170304/20170304.2d'_
+       Using the infilename example, choosing '1' as the outfilename is equivalent to setting the outfilename as:  _'/kingair_data/snowie17/2DP/20170304/20170304.2d'_

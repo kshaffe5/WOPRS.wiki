@@ -4,7 +4,7 @@
 
 **Housekeeping Data Abbreviations:**
 (This information is also available in both SPEC manuals)
-Note that most of the variables in housekeeping require conversion factors because the values are easier to store.
+         Note that most of the variables in housekeeping require conversion factors because the values are easier to store.
 * HE0V - Horizontal Element 0 Voltage
 * HE64V - Horizontal Element 64 Voltage
 * HE127V - Horizontal Element 127 Voltage

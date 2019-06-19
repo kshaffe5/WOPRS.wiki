@@ -10,4 +10,11 @@
 * VE0V - Vertical Element 0 Voltage
 * VE64V - Vertical Element 64 Voltage
 * VE127V - Vertical Element 127 Voltage
-* 
+* RPPS - Raw Positive Power Supply
+* RNPS - Raw Negative Power Supply
+* HarmTxTemp - Horizontal Arm (Tx) Temp
+* HarmRxTemp - Horizontal Arm (Rx) Temp
+* VarmTxTemp - Vertical Arm (Tx) Temp
+* VarmRxTemp - Vertical Arm (Rx) Temp
+* HtipTxTemp - Horizontal Tip (Tx) Temp
+* HtipRxTemp - Horizontal Tip (Rx) Temp

@@ -4,3 +4,5 @@
 
 **Housekeeping Data:**
 (This information is also available in both SPEC manuals)
+* HE0V - Horizontal Element 0 Voltage
+* HE64V - Horizontal Element 64 Voltage

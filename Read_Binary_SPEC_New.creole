@@ -49,4 +49,8 @@
 * HOPs - Number of Horizontal Overload Periods
 * VOPs - Number of Vertical Overload Periods
 * CC - Compression Configuration (Bits 0 and 1 represent the compression mode where 0 is stereo only, 1 is both channels, 2 is horizontal only, and 3 is vertical only. Bit 2 is a 1 if a timing word reset was performed. All other bits are unused. See the SPEC manuals for more info.)
-* 
+* FIFO - Number of Empty FIFO Faults
+* Spare2 - Spare 2
+* Spare3 - Spare 3
+* tas - True Air Speed
+* time - Timing Word

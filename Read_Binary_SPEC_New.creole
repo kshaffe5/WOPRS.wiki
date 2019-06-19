@@ -23,3 +23,10 @@
 * FVesselTemp - Forward Vessel temp
 * HLTemp - Horizontal Laser Temp
 * VLTemp - Vertical Laser Temp
+* FPTemp - Front Plate Temp
+* PSTemp - Power Supply Temp
+* n5Vsupply - -5V supply
+* p5Vsupply - +5V supply
+* CanIP - Can Internal Pressure
+* HE21V - Horizontal Element 21 Voltage
+* HE42V - Horizontal Element 42 Voltage

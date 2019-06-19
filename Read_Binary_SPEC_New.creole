@@ -38,4 +38,15 @@
 * VE106V - Vertical Element 106 Voltage
 * VPD - Vertical Particles Detected
 * HPD - Horizontal Particles Detected
-* HOs - Heater Outputs (Uses bits 0-12 corresponding to the heater zones 0-12. '1' if the heater zone is turned on.)
+* HOs - Heater Outputs (Uses bits 0-12 corresponding to the heater zones 0-12. '1' if the heater zone is turned on. See the SPEC manuals for more info.)
+* HLDrive - Horizontal Laser Drive
+* VLDrive - Vertical Laser Drive
+* HMbits - Horizontal Masked Bits (count)
+* VMbits - Vertical Masked Bits (count)
+* SPF - Number of Stereo Particles Found
+* TWMs - Number of Timing Word Mismatches
+* SCMs - Number of Slice Count Mismatches
+* HOPs - Number of Horizontal Overload Periods
+* VOPs - Number of Vertical Overload Periods
+* CC - Compression Configuration (Bits 0 and 1 represent the compression mode where 0 is stereo only, 1 is both channels, 2 is horizontal only, and 3 is vertical only. Bit 2 is a 1 if a timing word reset was performed. All other bits are unused. See the SPEC manuals for more info.)
+* 

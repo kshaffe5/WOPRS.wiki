@@ -18,3 +18,8 @@
 * VarmRxTemp - Vertical Arm (Rx) Temp
 * HtipTxTemp - Horizontal Tip (Tx) Temp
 * HtipRxTemp - Horizontal Tip (Rx) Temp
+* ROBTemp - Rear Optical Bridge Temp
+* DSPBoardTemp - DSP Board Temp
+* FVesselTemp - Forward Vessel temp
+* HLTemp - Horizontal Laser Temp
+* VLTemp - Vertical Laser Temp

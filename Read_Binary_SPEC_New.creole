@@ -30,3 +30,12 @@
 * CanIP - Can Internal Pressure
 * HE21V - Horizontal Element 21 Voltage
 * HE42V - Horizontal Element 42 Voltage
+* HE85V - Horizontal Element 85 Voltage
+* HE106V - Horizontal Element 106 Voltage
+* VE21V - Vertical Element 21 Voltage
+* VE42V - Vertical Element 42 Voltage
+* VE85V - Vertical Element 85 Voltage
+* VE106V - Vertical Element 106 Voltage
+* VPD - Vertical Particles Detected
+* HPD - Horizontal Particles Detected
+* HOs - Heater Outputs (Uses bits 0-12 corresponding to the heater zones 0-12. '1' if the heater zone is turned on.)

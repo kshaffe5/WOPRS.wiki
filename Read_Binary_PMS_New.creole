@@ -8,3 +8,5 @@ Read_Binary_PMS_New starts by creating the output file name. This is done much i
 * **'C4'** - fast-2DC
 * **'C5'** - CIP
 * **'C6'** - fast-2DC
+* **'P1'** - 2DP
+* **'P2'** - 2DP

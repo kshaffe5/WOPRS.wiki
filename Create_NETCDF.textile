@@ -16,10 +16,13 @@ Create_NETCDF is the lead function for the Create_NETCDF step. The user calls Cr
   * **infilename**: The path of the unprocessed input data file. 
        (Example: _'/kingair_data/pacmice16/cip/20160818/20160818143905/'_)
 
-  * **outfilename**: The full directory listing of the desired output file. The user also can just set this to '1' if the desired output file has the same name as the input file. The name of the output file with be the outfilename with 'DIMG.' before the file name and '.*.cdf' after the file name. The * value will depend on the probetype of the file.
-       (Example: _'/home/kshaffe5/files/20170304.2DP'_)
+  * **outfilename**: The desired name of the output file.
+       (Example: _'DIMG.20160818.cip.cdf'_)
        **or**
        (Example: _'1'_) 
        Using the infilename example, choosing '1' as the outfilename is equivalent to setting the outfilename as:  _'/kingair_data/snowie17/2DP/20170304/20170304.2d'_
 
-  * **probetype**: The shorthand name of the type of probe that produced the data. Supported probetypes are: '2DS', 'HVPS', 'CIPG', '2DC', and '2DP'. Users must call '2D' for PMS probe data sets that include both 2DP and 2DC data. Users can also call '2D' if they are unsure about which PMS probes were active for their data set.
+  * **probetype**: The shorthand name of the type of probe that produced the data. Supported probetypes are: '2DS', 'HVPS', 'CIPG', '2DC', and '2DP'. In this case call 'CIPG'.
+
+ * **outfilepath**: The path of the unprocessed input data file. 
+       (Example: _'/kingair_data/pacmice16/cip/20160818/cip_20160818'_)

@@ -1,4 +1,4 @@
-Create_NETCDF is the lead function for the Create_NETCDF step. The user calls Create_NETCDF along with the name of the input file, the name of the desired output file, and the probetype that produced the data file. This function displays an error if either the input file does not exist or the probetype is not supported.
+Create_NETCDF is the lead function for the Create_NETCDF step. The user calls Create_NETCDF along with the name of the input file, the name of the desired output file, and the probetype that produced the data file. This function displays an error if either the input file does not exist or the probetype is not supported. Please note that there are two different sets of instructions for the SPEC/PMS and the CIPG.
 
 **Required User Inputs (applicable to the SPEC and PMS probetypes):**
   * **infilename**: The full directory listing of the unprocessed input data file. 

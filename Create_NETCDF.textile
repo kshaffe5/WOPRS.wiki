@@ -18,9 +18,6 @@ Create_NETCDF is the lead function for the Create_NETCDF step. The user calls Cr
 
   * **outfilename**: The desired name of the output file.
        (Example: _'DIMG.20160818.cip.cdf'_)
-       **or**
-       (Example: _'1'_) 
-       Using the infilename example, choosing '1' as the outfilename is equivalent to setting the outfilename as:  _'/kingair_data/snowie17/2DP/20170304/20170304.2d'_
 
   * **probetype**: The shorthand name of the type of probe that produced the data. Supported probetypes are: '2DS', 'HVPS', 'CIPG', '2DC', and '2DP'. In this case call 'CIPG'.
 

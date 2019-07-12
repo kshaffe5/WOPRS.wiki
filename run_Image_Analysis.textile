@@ -7,4 +7,4 @@ run_Image_Analysis is the lead function for the second step of processing, the I
 
   * **probetype**: The shorthand name of the type of probe that produced the data. Supported probetypes are: '2DS', 'HVPS', 'CIPG', '2DC', and '2DP'. Users must call '2D' for PMS probe data sets that include both 2DP and 2DC data. Users can also call '2D' if they are unsure about which PMS probes were active for their data set.
 
- * **nChucks**: 
+ * **nChucks**: The number of CPU's to have performing parallel processing. The maximum is 8, which is recommended unless the file is very small.

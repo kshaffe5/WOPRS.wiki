@@ -9,7 +9,4 @@ run_Image_Analysis is the lead function for the second step of processing, the I
 
  * **nChucks**: The number of CPU's to have performing parallel processing. The maximum is 8, which is recommended unless the file is very small.
 
- * **projectname**: The name of the project that the data is from.
-      (Examples: _'SNOWIE', 'APEX','TECPEC', etc..._)
-
  * **threshold**: THIS IS ONLY APPLICABLE TO THE CIPG. It represents the shading threshold that will be considered 'shaded', by percentage. The default is 50.

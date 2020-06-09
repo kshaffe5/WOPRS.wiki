@@ -1,7 +1,7 @@
 Image_Analysis_core is called from run_Image_Analysis. This is the base MATLAB function for analyzing image data. 
 
 
-Inputs:
+  **Inputs:**
 * **infile:** full directory listing of the image file created during the OAP_to_NETCDF step.
 * **outfile:** infilename with '.proc.cdf' at the end of the file name
 * **probetype:** the shorthand name of the probe (ex. '2DS', 'CIPG', etc...)

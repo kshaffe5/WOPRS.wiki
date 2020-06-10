@@ -2,6 +2,8 @@ Image_Analysis_core is called from run_Image_Analysis. This is the base MATLAB f
 
 The purpose of this step is to calculate parameters about OAP images and to then use those parameters to filter out artifacts before they are counted in size distributions. All information calculated in this step is stored in a new NETCDF file that is named: 'PROC._date and time_._prbtype_.cdf'.
 
+All parameter calculations and artifact rejections take place in the Image_Analysis_Classification_level's. The classification levels are called in order, starting with 1, from Image_Analysis_core. If the image fits the criteria for being an artifact, then it gets returned to Image_Analysis_core and nothing else is calculated about it. This is to save time because if the image is flagged as an artifact, then it is assumed to not be a real image, and thus any calculations about it would be meaningless. Reject_status is the variable that contains information about whether or not an image was flagged as an artifact. If the image was not flagged, then 
+
 
   **Inputs:**
 * **infile:** full directory listing of the image file created during the OAP_to_NETCDF step.

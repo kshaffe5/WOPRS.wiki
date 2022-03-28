@@ -4,14 +4,14 @@ run_OAP_to_NETCDF is the lead function for the OAP_to_NETCDF step. The user call
   * **infilename**: The full directory listing of the unprocessed input data file. 
        (Example: _'/kingair_data/snowie17/2DP/20170304/20170304.2d'_)
 
-  * **probetype**: The shorthand name of the type of probe that produced the data. Supported probetypes are: '2DS', 'HVPS', 'CIPG', '2DC', and '2DP'. Users must call '2D' for PMS probe data sets that include both 2DP and 2DC data. Users can also call '2D' if they are unsure about which PMS probes were active for their data set.
+  * **probetype**: The shorthand name of the type of probe that produced the data. Supported probetypes are: '2DS', 'HVPS', 'CIP', '2DC', and '2DP'. Users must call '2D' for PMS probe data sets that include both 2DP and 2DC data. Users can also call '2D' if they are unsure about which PMS probes were active for their data set.
 
-**Required User Inputs (applicable to the CIPG):**
+**Required User Inputs (applicable to the CIP):**
   * **infilename**: The path of the unprocessed input data file. 
        (Example: _'/kingair_data/pacmice16/cip/20160818/20160818143905/'_)
 **Note: Make sure to move/delete cal and sonic csv files from the datetime folder, otherwise you will encounter an error.**
 
-  * **probetype**: The shorthand name of the type of probe that produced the data. Supported probetypes are: '2DS', 'HVPS', 'CIPG', '2DC', and '2DP'. In this case call 'CIPG'.
+  * **probetype**: The shorthand name of the type of probe that produced the data. Supported probetypes are: '2DS', 'HVPS', 'CIP', '2DC', and '2DP'. In this case call 'CIP'.
 
   * **outfilename**: The desired name of the output file.
        (Example: _'/kingair_data/pacmice16/cip/20160818/cip_20160818/20160818'_)

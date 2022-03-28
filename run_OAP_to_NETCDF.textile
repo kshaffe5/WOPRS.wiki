@@ -9,6 +9,7 @@ run_OAP_to_NETCDF is the lead function for the OAP_to_NETCDF step. The user call
 **Required User Inputs (applicable to the CIPG):**
   * **infilename**: The path of the unprocessed input data file. 
        (Example: _'/kingair_data/pacmice16/cip/20160818/20160818143905/'_)
+**Note: Make sure to move/delete cal and sonic csv files from the datetime folder, otherwise you will encounter an error.**
 
   * **probetype**: The shorthand name of the type of probe that produced the data. Supported probetypes are: '2DS', 'HVPS', 'CIPG', '2DC', and '2DP'. In this case call 'CIPG'.
 

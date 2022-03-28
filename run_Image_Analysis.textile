@@ -1,12 +1,11 @@
 run_Image_Analysis is the lead function for the second step of processing, the Image_Analysis step. run_Image Analysis is to be called after the OAP_to_NETCDF step is complete. The main purpose of this function is to begin the parallel processing before the actual analyzing of images is done. 
 
-**Required User Inputs (applicable to the SPEC and PMS probetypes):**
-  * **infilename**: The full directory listing of the image file created during the OAP_to_NETCDF step. 
+**Required User Inputs:**
+* **infilename**: The full directory listing of the image file created during the OAP_to_NETCDF step. 
        (Example: _'/kingair_data/snowie17/2DP/20170304/DIMG.20170304.2dp.cdf'_)
 
+* **probetype**: The shorthand name of the type of probe that produced the data. Supported probetypes are: '2DS', 'HVPS', 'CIPG', '2DC', and '2DP'. Users must call '2D' for PMS probe data sets that include both 2DP and 2DC data. Users can also call '2D' if they are unsure about which PMS probes were active for their data set.
 
-  * **probetype**: The shorthand name of the type of probe that produced the data. Supported probetypes are: '2DS', 'HVPS', 'CIPG', '2DC', and '2DP'. Users must call '2D' for PMS probe data sets that include both 2DP and 2DC data. Users can also call '2D' if they are unsure about which PMS probes were active for their data set.
+* **nChucks**: The number of CPU's to have performing parallel processing. The maximum is 8, which is recommended unless the file is very small.
 
- * **nChucks**: The number of CPU's to have performing parallel processing. The maximum is 8, which is recommended unless the file is very small.
-
- * **threshold**: THIS IS ONLY APPLICABLE TO THE CIPG. It represents the shading threshold that will be considered 'shaded', by percentage. The default is 50.
+* **threshold**: THIS IS ONLY APPLICABLE TO THE CIPG.FOR ALL OTHER PROBTYPES THIS CAN BE LEFT BLANK. It represents the shading threshold that will be considered 'shaded', by percentage. The default is 50.

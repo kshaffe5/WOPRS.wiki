@@ -6,6 +6,8 @@ Poisson spots occur in spherical particles and they manifest as holes in the cen
 * **For particles with a filled area between 50 and 150 pixels:** The filled area must be at least 60% of the area of the smallest enclosing circle
 * **For particles with a filled area smaller than 50 pixels:** All images with 1 hole are Poisson corrected because the resolution is too low to differentiate particle shapes.
 
+Images that are corrected for Poisson spots are corrected using the method proposed in Korolev 2007.
+
 **Outputs:**
 * **corrected_diameter:** The diameter of the image after it has been corrected for having a Poisson spot.
 * **poisson_corrected:** '0' = not poisson corrected, '1' = poisson corrected

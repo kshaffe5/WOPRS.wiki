@@ -1,6 +1,5 @@
-This is the second level that images are sent to from Image_Analysis_core. Only images that are not flagged at level 1 reach this function. This function is designed to catch large holes that are caused by Poisson spots. There are 2 criteria that the images have to meet to not be flagged at this level:
+This is the second level that images are sent to from Image_Analysis_core. Only images that do have an artifact_status of 1 (aka not rejected) reach this function. This function is designed to catch holes that are caused by Poisson spots, and correct for them.
 
-**This criteria is arbitrary and is subject to change.**
 
 **1)** If the image has 1 hole, then the area of the hole cannot be larger than the area of the shadowed image.
 

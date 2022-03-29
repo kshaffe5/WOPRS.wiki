@@ -2,16 +2,20 @@ This is the first level that images are sent to from Image_Analysis_core. This f
 
 **1)** The image is not rejected.
 
-**2)** 'Zero image' The image must have at least 1 shadowed pixel. (This should never happen but in the event of any errors they should be caught here)
+**2)** 'Zero image' The image does not have at least 1 shadowed pixel.
 
-**3)** The image must be less than 500 pixels in length. Any image longer than this is almost certainly a streaker or stuck bit.
+**3)** 'Shattered particle'. This artifact status is not currently in use as interarrival times appear to be unusable.
 
-**4)** The image cannot be 5x wider than it is tall, or vice-versa. This is supposed to catch egregiously stretched or squished images that occur as a result of an incorrect true airspeed being used by the probe. 
+**4)** 'Streaker'. The image is 10x longer than it is wide.
+
+**5)** 'Stuck bit'. The image is 4 or more pixels long, but only 1 pixel wide.
+
+**6)** 'Sliced image'. At least 10% of the first slice in an image is shadowed.
+
+**7)** 'Multiple particle' or 'Broken images'. There is more than 1 'particle' in a single image AND the total area of the image is smaller than 300 pixels, the largest piece is smaller than 75 pixelss, and the largest piece is less than 80% of the total area of the image OR the largest piece is less than 75% of the total area of the image, there are more than 5 pieces, and the largest piece is less than 200 pixels.
 
 
 **Outputs/Calculated Parameters:**
 * **slicecount:** The width of the image in terms of pixels.
-* **height:** The height of the image in terms of pixels.
-* **equiv_diam:** The maximum diameter of the image. Calculated by drawing the smallest possible enclosing circle around the image and then taking the diameter of that circle. 
-* **area:** The area of the image in terms of the total number of shadowed pixels. 
-* **reject_status:** 0 if meets every criteria, 1 if it doesn't. If reject_status is 1, then the image will be returned to Image_Analysis_core and it will not go through the next two levels. 
+* **in_status:** How much of the particle is visible in the image. 'A' means that the entire particle was imaged, 'I' means that the center of the particle is in the image, and 'O' means that the center of the particle is not in the image.
+* **reject_status:** Described above

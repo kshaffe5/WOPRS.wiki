@@ -1,12 +1,10 @@
 This is the second level that images are sent to from Image_Analysis_core. Only images that do have an artifact_status of 1 (aka not rejected) reach this function. This function is designed to catch holes that are caused by Poisson spots, and correct for them.
 
 
-**1)** If the image has 1 hole, then the area of the hole cannot be larger than the area of the shadowed image.
-
-**2)** If the image has more than 1 hole (which often happens with larger ice particles), the total area of the holes cannot exceed 2x the shadowed area. 
-
 
 **Outputs:**
 * **corrected_diameter:** The diameter of the image after it has been corrected for having a Poisson spot.
+* **poisson_corrected:** '0' = not poisson corrected, '1' = poisson corrected
 * **num_holes:** The total number of holes in the image.
-* **hole_area:** The total area of any hole(s) found in the image, in terms of number of pixels.
+* **num_pieces:** The total number of separate pieces in a single image. 
+* **filled_area:** The total area of the image with all holes filled in (larger the true area of the image because Poisson spots make the image expand).

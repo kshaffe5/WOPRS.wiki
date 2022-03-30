@@ -2,7 +2,9 @@ This is the third, and final, level that images are sent to from Image_Analysis_
 
 
 **Outputs/Calculated Parameters:**
-* **eccentricity:** A measure of image circularity. 0 is a circle, 1 is a line segment.
-* **circularity:** Another measure of image circularity. Calculated by the equation (4*area*pi)/(perimeter^2). 1 for a perfect circle, less for anything non-circular.
+* **aspect_ratio:** Major axis length / minor axis length. Larger values indicate more linear image shapes
+* **diameter:** Diameter of the smallest enclosing circle (max diameter of the image). This value is not calculated for Poisson corrected images because they already have a diameter from level 2.
+* **perimeter:** Number of shadowed pixels at the edge of an image.
+* **area:** Number of shadowed pixels. This value is not calculated for Poisson corrected images because they already have an area from level 2.
+* **area_ratio:** Measured area / area of the smallest enclosing circle. This is a measure of the circularity of the image. 1 = perfect circle, goes to 0 as an image gets less circular. This value is not calculated for Poisson corrected images because they already have an area_ratio from level 2.
 * **orientation:** The angle between the x-axis and the major axis.
-* **reject_status:** 0 if meets every criteria, 2 if it doesn't. If reject_status is 2, then the image will be returned to Image_Analysis_core and it will not go through the next level. 

@@ -4,9 +4,10 @@ run_SizeDist is the lead function for the third step of processing, the Size_Dis
 * **ncfile**: The aircraft data file for a given flight.
        (Example: _'/kingair_data/snowie17/work/123456.c1.nc'_)
 
-* **probetype**: The directory in which the PROC files for a given flight are stored.
+* **PROC_directory**: The directory in which the PROC files for a given flight are stored.
        (Example:_'/kingair_data/snowie17/OAP_processed/123456'_)
 
-* **nChucks**: The number of CPU's to have performing parallel processing. The maximum is 8, which is recommended unless the file is very small.
+* **probe**: The probetype to be used for generating size distributions.
+       (Example:_'2DS'_)
 
-* **threshold**: THIS IS ONLY APPLICABLE TO THE CIPG.FOR ALL OTHER PROBTYPES THIS CAN BE LEFT BLANK. It represents the shading threshold that will be considered 'shaded', by percentage. The default is 50.
+* **setupfile**: The file that includes all of the setup information to be used for generating size distributions. If the user hasn't changed the default name of this file then it should be something like:  _'/username/WOPRS/Size_Distributions/setup_SizeDist.txt'_

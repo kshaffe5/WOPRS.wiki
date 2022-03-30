@@ -1,10 +1,4 @@
-This is the third, and final, level that images are sent to from Image_Analysis_core. Only images that are not flagged at levels 1 and 2 reach this function. This function is designed to catch all other artifacts that are not caught by levels 1 and 2. This function is designed to be subject to change indefinitely. Any user who wants to add new criteria should do so in this function. At this time, there are 2 criteria that the images have to meet to not be flagged at this level:
-
-**This criteria is arbitrary and is subject to change.**
-
-**1)** The largest piece must be larger than half the area of all of the other pieces combined or the largest piece must be larger than 500 pixels in area.
-
-**2)** The total area of all of the pieces combined must be greater than 300 pixels or there are less than 5 pieces.
+This is the third, and final, level that images are sent to from Image_Analysis_core. As with level 2, only images that are not rejected reach this function. This function is designed to calculate useful parameters about each image. Many parameters can be calculated using the built-in MATLAB function 'regionprops'. I recommend consulting the [regionprops help page](https://www.mathworks.com/help/images/ref/regionprops.html) before writing any new code to calculate something because there is a decent chance that regionprops can do it for you.
 
 
 **Outputs/Calculated Parameters:**

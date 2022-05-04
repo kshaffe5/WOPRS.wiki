@@ -14,6 +14,8 @@
 
 **Image_Analysis**
 
+[setup_Image_Analysis](https://github.com/kshaffe5/WOPRS/wiki/setup_Image_Analysis)
+
 [run_Image_Analysis](https://github.com/kshaffe5/WOPRS/wiki/run_Image_Analysis)
 
 [Image_Analysis_core](https://github.com/kshaffe5/WOPRS/wiki/Image_Analysis_core)

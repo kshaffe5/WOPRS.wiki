@@ -28,6 +28,8 @@
 
 **Size_Distributions**
 
+[setup_SizeDist](https://github.com/kshaffe5/WOPRS/wiki/setup_SizeDist)
+
 [run_SizeDist](https://github.com/kshaffe5/WOPRS/wiki/run_SizeDist)
 
 [Generate_SizeDist](https://github.com/kshaffe5/WOPRS/wiki/Generate_SizeDist)

@@ -8,3 +8,4 @@ This is the third, and final, level that images are sent to from Image_Analysis_
 * **area:** Number of shadowed pixels. This value is not calculated for Poisson corrected images because they already have an area from level 2.
 * **area_ratio:** Measured area / area of the smallest enclosing circle. This is a measure of the circularity of the image. 1 = perfect circle, goes to 0 as an image gets less circular. This value is not calculated for Poisson corrected images because they already have an area_ratio from level 2.
 * **orientation:** The angle between the x-axis and the major axis.
+* **circularity:** Calculated using the formula (4*area*pi) / (perimeter^2). Only calculated for images above 10 pixels in diameter.
